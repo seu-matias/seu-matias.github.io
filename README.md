@@ -29,7 +29,7 @@ Abra http://localhost:5173
 ## Pendências (dependem do cliente)
 1. **Fotos em alta resolução.** A maioria vem do Instagram com 360 a 480 px de largura e fica levemente suave em telas grandes. Pedir os originais.
 2. **Autorização dos clientes fotografados** para o antes e depois de prótese capilar, que está em destaque no site.
-3. **Peterson:** foto e função. Hoje o cartão dele usa o bigode no lugar da foto. Confirmar também a função do Frank e do João Vitor.
+3. **Equipe:** confirmar a função do Frank e do João Vitor. A agenda online e o Instagram ainda podem mostrar profissionais que saíram; conferir se as fotos da galeria mostram só quem está na equipe hoje.
 4. **Confirmar os preços.** Vêm da agenda online e podem mudar. Faltam os valores de sobrancelha, depilação de orelhas e bigode.
 5. **Domingo:** confirmar se fecha. Hoje o site diz "Consulte pelo WhatsApp".
 6. **Textos da prótese capilar** (avaliação gratuita, os 4 passos, natural/leve/resistente/discreto): foram tirados das artes do próprio cliente. Confirmar que ainda valem.

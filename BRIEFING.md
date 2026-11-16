@@ -29,7 +29,7 @@ Sem preço publicado: sobrancelha, depilação de orelhas, bigode, prótese capi
 Segunda a sexta 8h30 às 12h e 14h às 19h. Sábado 8h30 às 17h. Domingo não consta.
 
 ## Equipe (agenda online)
-Frank Seu Matias, João Vitor, Peterson. Cargos não informados.
+Frank Seu Matias e João Vitor. Cargos não informados. (Peterson constava na agenda online, mas saiu da equipe e foi retirado do site em 16/11/2026.)
 
 ## Comodidades e pagamento
 Wi-Fi, estacionamento, acessibilidade, atende crianças. Dinheiro, crédito, débito, Pix, pagamento online e parcelado.

@@ -252,8 +252,6 @@ p { max-width: 62ch; }
 .pessoa__foto { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 3px; background: var(--tinta-2); }
 .pessoa__foto img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
 .pessoa:hover .pessoa__foto img { transform: scale(1.06); }
-.pessoa--sem-foto .pessoa__foto { display: grid; place-items: center; background: var(--amarelo-escuro); }
-.pessoa--sem-foto .pessoa__foto svg { width: 55%; fill: var(--tinta); }
 .pessoa h3 { color: var(--amarelo); padding: 0 4px; }
 .pessoa .btn { background: var(--amarelo); color: var(--tinta); margin-left: 4px; }
 .pessoa .btn:hover { background: var(--amarelo-claro); }
@@ -385,7 +383,7 @@ p { max-width: 62ch; }
   .servicos__grid { grid-template-columns: 1.4fr 1fr; gap: 32px; }
   .pedido { position: sticky; top: calc(var(--topo-h) + 20px); }
   .protese__grid { grid-template-columns: 420px 1fr; gap: 72px; }
-  .equipe__grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .equipe__grid { grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 760px; margin-inline: auto; }
   .mosaico { columns: 3; column-gap: 16px; }
   .mosaico figure { margin-bottom: 16px; }
   .avals__topo { grid-template-columns: auto 1fr; gap: 40px; }
