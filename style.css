@@ -193,6 +193,8 @@ p { max-width: 62ch; }
 .svc__preco b { font-family: var(--f-titulo); font-weight: 800; font-size: 1.8rem; line-height: 1; }
 .svc__preco small { font-size: .86rem; color: var(--texto-suave); }
 .svc.is-on .svc__preco small { color: var(--tinta); }
+.menu__tit { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 14px 18px; background: var(--tinta); color: var(--amarelo); scroll-margin-top: calc(var(--topo-h) + 12px); }
+.menu__tit small { font-family: inherit; font-size: .9rem; font-weight: 400; color: #E6E1D5; text-transform: none; letter-spacing: 0; }
 .menu__extra { display: grid; gap: 10px; padding: 18px; font-size: .98rem; }
 .menu__extra a { font-weight: 700; text-underline-offset: 3px; }
 .menu__nota { font-size: .86rem; color: var(--texto-suave); }

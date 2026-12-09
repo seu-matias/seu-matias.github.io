@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;700&family=Lobster&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=0812">
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
     "url": "https://seu-matias.github.io/",
     "telephone": "+5547999788806",
     "image": "https://seu-matias.github.io/assets/og-image.jpg",
-    "priceRange": "R$ 15 - R$ 160",
+    "priceRange": "R$ 15 - R$ 320",
     "paymentAccepted": "Dinheiro, cartão de crédito, cartão de débito, Pix",
     "address": {
       "@type": "PostalAddress",
@@ -203,41 +203,109 @@
 
       <div class="servicos__grid">
         <div class="menu rv">
-          <label class="svc" data-nome="Corte de cabelo" data-preco="45" data-min="30">
+          <h3 class="menu__tit">Serviços</h3>
+          <label class="svc" data-nome="Cabelo" data-preco="50" data-min="30">
             <input type="checkbox">
             <span class="svc__box" aria-hidden="true"></span>
-            <span class="svc__txt"><strong>Corte de cabelo</strong><small>Social, degradê ou do seu jeito.</small></span>
-            <span class="svc__preco"><b>R$ 45</b><small>30 min</small></span>
+            <span class="svc__txt"><strong>Cabelo</strong><small>Social, degradê ou do seu jeito.</small></span>
+            <span class="svc__preco"><b>R$ 50</b><small>30 min</small></span>
           </label>
-          <label class="svc" data-nome="Corte de cabelo e barba" data-preco="80" data-min="60">
+          <label class="svc" data-nome="Barba" data-preco="50" data-min="30">
             <input type="checkbox">
             <span class="svc__box" aria-hidden="true"></span>
-            <span class="svc__txt"><strong>Corte de cabelo e barba</strong><small>O combo completo, na mesma cadeira.</small></span>
-            <span class="svc__preco"><b>R$ 80</b><small>1h</small></span>
+            <span class="svc__txt"><strong>Barba</strong><small>Com toalha quente e bigode alinhado.</small></span>
+            <span class="svc__preco"><b>R$ 50</b><small>30 min</small></span>
           </label>
-          <label class="svc" data-nome="Barba com toalha quente" data-preco="40" data-min="30">
+          <label class="svc" data-nome="Cabelo e barba" data-preco="90" data-min="60">
             <input type="checkbox">
             <span class="svc__box" aria-hidden="true"></span>
-            <span class="svc__txt"><strong>Barba com toalha quente</strong><small>Barba modelada e bigode alinhado.</small></span>
-            <span class="svc__preco"><b>R$ 40</b><small>30 min</small></span>
+            <span class="svc__txt"><strong>Cabelo e barba</strong><small>O combo completo, na mesma cadeira.</small></span>
+            <span class="svc__preco"><b>R$ 90</b><small>1h</small></span>
           </label>
-          <label class="svc" data-nome="Cera para depilação de nariz" data-preco="15" data-min="15">
+          <label class="svc" data-nome="Cabelo máquina" data-preco="30">
             <input type="checkbox">
             <span class="svc__box" aria-hidden="true"></span>
-            <span class="svc__txt"><strong>Cera para depilação de nariz</strong><small>Rápido, para o acabamento ficar completo.</small></span>
-            <span class="svc__preco"><b>R$ 15</b><small>15 min</small></span>
+            <span class="svc__txt"><strong>Cabelo máquina</strong><small>Corte feito só na máquina.</small></span>
+            <span class="svc__preco"><b>R$ 30</b></span>
           </label>
-          <label class="svc" data-nome="Manutenção de prótese capilar" data-preco="160" data-min="120">
+          <label class="svc" data-nome="Barba máquina" data-preco="30">
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>Barba máquina</strong><small>Barba feita só na máquina.</small></span>
+            <span class="svc__preco"><b>R$ 30</b></span>
+          </label>
+          <label class="svc" data-nome="Manutenção de prótese capilar" data-preco="170" data-min="120">
             <input type="checkbox">
             <span class="svc__box" aria-hidden="true"></span>
             <span class="svc__txt"><strong>Manutenção de prótese capilar</strong><small>Ajuste periódico para a prótese ficar sempre perfeita.</small></span>
-            <span class="svc__preco"><b>R$ 160</b><small>2h</small></span>
+            <span class="svc__preco"><b>R$ 170</b><small>2h</small></span>
+          </label>
+          <label class="svc" data-nome="Limpeza de pele" data-preco="40">
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>Limpeza de pele</strong><small>Para completar o cuidado.</small></span>
+            <span class="svc__preco"><b>R$ 40</b></span>
+          </label>
+          <label class="svc" data-nome="Sobrancelha" data-preco="15">
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>Sobrancelha</strong><small>Acabamento do olhar.</small></span>
+            <span class="svc__preco"><b>R$ 15</b></span>
+          </label>
+          <label class="svc" data-nome="Depilação de nariz e orelha" data-preco="15" data-min="15">
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>Depilação de nariz e orelha</strong><small>Rápido, para o acabamento ficar completo.</small></span>
+            <span class="svc__preco"><b>R$ 15</b><small>15 min</small></span>
+          </label>
+
+          <h3 class="menu__tit" id="pacotes">Pacotes <small>Economia e estilo em dobro</small></h3>
+          <label class="svc" data-nome="Pacote 2 cortes" data-preco="90" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>2 cortes</strong></span>
+            <span class="svc__preco"><b>R$ 90</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 4 cortes" data-preco="180" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>4 cortes</strong></span>
+            <span class="svc__preco"><b>R$ 180</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 2 barbas" data-preco="90" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>2 barbas</strong></span>
+            <span class="svc__preco"><b>R$ 90</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 4 barbas" data-preco="180" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>4 barbas</strong></span>
+            <span class="svc__preco"><b>R$ 180</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 2 cabelo e barba" data-preco="160" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>2 cabelo e barba</strong></span>
+            <span class="svc__preco"><b>R$ 160</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 4 cabelo e barba" data-preco="320" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>4 cabelo e barba</strong></span>
+            <span class="svc__preco"><b>R$ 320</b></span>
+          </label>
+          <label class="svc" data-nome="Pacote 2 manutenções de prótese capilar" data-preco="300" data-pacote>
+            <input type="checkbox">
+            <span class="svc__box" aria-hidden="true"></span>
+            <span class="svc__txt"><strong>2 manutenções de prótese capilar</strong></span>
+            <span class="svc__preco"><b>R$ 300</b></span>
           </label>
 
           <div class="menu__extra">
-            <p><strong>Também fazemos:</strong> sobrancelha, depilação de orelhas e bigode. Pergunte o valor no WhatsApp.</p>
             <p><strong>Prótese capilar nova?</strong> A avaliação é gratuita. <a href="#protese">Veja como funciona</a>.</p>
-            <p class="menu__nota">Valores da agenda online da barbearia. Podem mudar, confirme no atendimento.</p>
+            <p class="menu__nota">Valores sujeitos a alteração. Confirme no atendimento.</p>
           </div>
         </div>
 
@@ -309,7 +377,7 @@
             </li>
             <li class="rv">
               <span class="passos__n">4</span>
-              <div><h4>Manutenção</h4><p>Ajustes periódicos para manter tudo perfeito. A manutenção custa R$ 160 e leva cerca de 2 horas.</p></div>
+              <div><h4>Manutenção</h4><p>Ajustes periódicos para manter tudo perfeito. A manutenção custa R$ 170 e leva cerca de 2 horas.</p></div>
             </li>
           </ol>
 
@@ -434,7 +502,7 @@
         </details>
         <details>
           <summary>Quanto custa?</summary>
-          <p>Corte de cabelo R$ 45, corte e barba R$ 80, barba com toalha quente R$ 40 e cera para o nariz R$ 15. A manutenção da prótese capilar custa R$ 160. Veja tudo em <a href="#servicos">Monte o seu atendimento</a>.</p>
+          <p>Cabelo R$ 50, barba R$ 50, cabelo e barba R$ 90, e na máquina R$ 30. A manutenção da prótese capilar custa R$ 170. Também há pacotes, a partir de 2 cortes por R$ 90. Veja tudo em <a href="#servicos">Monte o seu atendimento</a>.</p>
         </details>
         <details>
           <summary>Qual o horário de atendimento?</summary>
@@ -450,7 +518,7 @@
         </details>
         <details>
           <summary>Como funciona a manutenção da prótese?</summary>
-          <p>São ajustes periódicos para a prótese continuar perfeita. A manutenção custa R$ 160 e leva cerca de 2 horas.</p>
+          <p>São ajustes periódicos para a prótese continuar perfeita. A manutenção custa R$ 170 e leva cerca de 2 horas.</p>
         </details>
         <details>
           <summary>Vocês atendem crianças?</summary>
@@ -585,6 +653,6 @@
   <button type="button" class="lb__nav lb__nav--n" id="lbN" aria-label="Próxima foto">&#8250;</button>
 </dialog>
 
-<script src="script.js"></script>
+<script src="script.js?v=0812"></script>
 </body>
 </html>

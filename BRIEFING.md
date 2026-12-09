@@ -14,16 +14,22 @@
 3. Agenda online (AppBarber): serviços com preço e duração, horários, equipe, comodidades, formas de pagamento, imagens de 800 px.
 4. Artes de prótese capilar do feed: "Como funciona" (avaliação, projeto personalizado, aplicação, manutenção), "avaliação gratuita", qualidades (natural, leve, resistente à água, discreto).
 
-## Serviços e preços (agenda online)
-| Serviço | Preço | Tempo |
-|---|---|---|
-| Corte de cabelo | R$ 45 | 30 min |
-| Corte de cabelo e barba | R$ 80 | 1h |
-| Barba com toalha quente | R$ 40 | 30 min |
-| Cera para depilação de nariz | R$ 15 | 15 min |
-| Manutenção de prótese capilar | R$ 160 | 2h |
+## Serviços e preços (artes enviadas pelo Frank, 08/12/2026)
+| Serviço | Preço |
+|---|---|
+| Cabelo | R$ 50 |
+| Barba | R$ 50 |
+| Cabelo e barba | R$ 90 |
+| Cabelo máquina | R$ 30 |
+| Barba máquina | R$ 30 |
+| Manutenção de prótese capilar | R$ 170 |
+| Limpeza de pele | R$ 40 |
+| Sobrancelha | R$ 15 |
+| Depilação de nariz e orelha | R$ 15 |
 
-Sem preço publicado: sobrancelha, depilação de orelhas, bigode, prótese capilar nova (avaliação gratuita).
+Pacotes: 2 cortes R$ 90; 4 cortes R$ 180; 2 barbas R$ 90; 4 barbas R$ 180; 2 cabelo e barba R$ 160; 4 cabelo e barba R$ 320; 2 manutenções de prótese R$ 300.
+
+Durações (agenda online, 11/2026): cabelo e barba avulsos 30 min, combo 1h, nariz 15 min, manutenção 2h. Os demais sem duração.
 
 ## Horários (agenda online)
 Segunda a sexta 8h30 às 12h e 14h às 19h. Sábado 8h30 às 17h. Domingo não consta.

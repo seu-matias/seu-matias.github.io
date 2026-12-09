@@ -30,7 +30,7 @@ Abra http://localhost:5173
 1. **Fotos em alta resolução.** A maioria vem do Instagram com 360 a 480 px de largura e fica levemente suave em telas grandes. Pedir os originais.
 2. **Autorização dos clientes fotografados** para o antes e depois de prótese capilar, que está em destaque no site.
 3. **Equipe:** confirmar a função do Frank e do João Vitor. A agenda online e o Instagram ainda podem mostrar profissionais que saíram; conferir se as fotos da galeria mostram só quem está na equipe hoje.
-4. **Confirmar os preços.** Vêm da agenda online e podem mudar. Faltam os valores de sobrancelha, depilação de orelhas e bigode.
+4. **Preços** atualizados em 08/12/2026 pelas artes do cliente. Pedir para ele atualizar também a agenda online (AppBarber) e confirmar a duração dos serviços novos.
 5. **Domingo:** confirmar se fecha. Hoje o site diz "Consulte pelo WhatsApp".
 6. **Textos da prótese capilar** (avaliação gratuita, os 4 passos, natural/leve/resistente/discreto): foram tirados das artes do próprio cliente. Confirmar que ainda valem.
 7. **Avaliações do Google:** exibidas com o texto original e nome abreviado. Confirmar se o cliente aprova.

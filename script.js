@@ -138,12 +138,14 @@
   }
   function reais(v) { return 'R$ ' + v; }
   function atualiza() {
-    var itens = [], total = 0, min = 0;
+    var itens = [], total = 0, min = 0, aConfirmar = false;
     svcs.forEach(function (s) {
       var on = $('input', s).checked;
       s.classList.toggle('is-on', on);
       if (on) {
-        var p = parseInt(s.getAttribute('data-preco'), 10), m = parseInt(s.getAttribute('data-min'), 10);
+        var p = parseInt(s.getAttribute('data-preco'), 10), m = parseInt(s.getAttribute('data-min'), 10) || 0;
+        // pacote ou serviço sem duração conhecida: não dá para somar o tempo
+        if (!m) aConfirmar = true;
         itens.push({ nome: s.getAttribute('data-nome'), preco: p, min: m });
         total += p; min += m;
       }
@@ -157,11 +159,11 @@
     });
     vazio.hidden = itens.length > 0;
     totalEl.textContent = reais(total);
-    tempoEl.textContent = tempo(min);
+    tempoEl.textContent = aConfirmar ? 'a confirmar' : tempo(min);
     var msg = msgPadrao;
     if (itens.length) {
       msg = 'Olá! Vim pelo site e quero agendar: ' + itens.map(function (i) { return i.nome; }).join(' + ') +
-        '. Total de ' + reais(total) + ', cerca de ' + tempo(min) + '. Quais horários vocês têm?';
+        '. Total de ' + reais(total) + (aConfirmar ? '' : ', cerca de ' + tempo(min)) + '. Quais horários vocês têm?';
     }
     btn.href = WA + encodeURIComponent(msg);
     btnTxt.textContent = itens.length ? 'Agendar este pedido no WhatsApp' : 'Agendar no WhatsApp';
